@@ -2,4 +2,4 @@ Welcome to the text-generating-lstm wiki!
 
 Link test below:
 
-[Google](Table of Contents)
+[Google](https://github.com/WasifArmanHaque/text-generating-lstm/wiki/Table-of-Contents)
